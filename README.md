@@ -184,7 +184,7 @@ Dự án này được phân phối dưới giấy phép MIT. Xem file `LICENSE`
 
 ## 👨‍💻 Tác giả
 
-**Your Name**
+**Dio**
 - GitHub: [@doi2523](https://github.com/doi2523)
 
 ---
