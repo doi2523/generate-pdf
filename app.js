@@ -2,6 +2,7 @@ const express = require("express");
 const bodyParser = require("body-parser");
 const PdfPrinter = require("pdfmake");
 const cors = require("cors");
+const path = require("path");
 const { urlToBase64 } = require("./src/utils/urlToBase64");
 
 const app = express();
@@ -18,10 +19,10 @@ app.use(cors(corsOptions));
 // Cấu hình font
 const fonts = {
   Roboto: {
-    normal: "fonts/Roboto/Roboto-Regular.ttf",
-    bold: "fonts/Roboto/Roboto-Medium.ttf",
-    italics: "fonts/Roboto/Roboto-Italic.ttf",
-    bolditalics: "fonts/Roboto/Roboto-MediumItalic.ttf",
+    normal: path.join(__dirname, "fonts/Roboto/Roboto-Regular.ttf"),
+    bold: path.join(__dirname, "fonts/Roboto/Roboto-Medium.ttf"),
+    italics: path.join(__dirname, "fonts/Roboto/Roboto-Italic.ttf"),
+    bolditalics: path.join(__dirname, "fonts/Roboto/Roboto-MediumItalic.ttf"),
   },
 };
 
